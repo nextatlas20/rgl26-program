@@ -3,8 +3,9 @@ slot: "10:15"
 speaker: "Lin Wei"
 affiliation: "Tsinghua University"
 email: "lin.wei@tsinghua.edu"
-title: "Scalable GNN Training"
-status: pending
+title: "Scalable GNN Training for Billion-Node Graphs"
+materials: "https://github.com/nextatlas20/rgl26-scalable-gnn-materials"
+status: confirmed
 ---
 
 We describe a partitioned training pipeline for graph neural networks that keeps

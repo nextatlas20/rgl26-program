@@ -4,7 +4,8 @@ speaker: "Dr. Maya Chen"
 affiliation: "Northfield University"
 email: "maya.chen@northfield.edu"
 title: "Graph Augmentation Beyond Homophily"
-status: pending
+materials: "https://github.com/nextatlas20/rgl26-graph-augmentation-materials"
+status: confirmed
 ---
 
 We revisit graph augmentation for graphs that violate the homophily assumption,

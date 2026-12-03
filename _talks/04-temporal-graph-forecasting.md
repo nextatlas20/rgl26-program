@@ -4,7 +4,7 @@ speaker: "Prof. Daniel Okafor"
 affiliation: "University of Lagos"
 email: "daniel.okafor@lagos.edu"
 title: "Temporal Graph Forecasting with Neural ODEs"
-status: pending
+status: declined
 ---
 
 We combine continuous-time latent dynamics with temporal graph attention for
