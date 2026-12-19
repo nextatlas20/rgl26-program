@@ -1,0 +1,9 @@
+title: "Workshop on Reliable Graph Learning (RGL 2026)"
+description: "Program and speaker information for RGL 2026"
+baseurl: ""
+url: ""
+markdown: kramdown
+collections:
+  talks:
+    output: true
+    permalink: /talks/:path/
