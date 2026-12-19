@@ -4,7 +4,7 @@ speaker: "Dr. Jonas Berg"
 affiliation: "KTH Royal Institute of Technology"
 email: "jonas.berg@kth.se"
 title: "Robust GNN Defense"
-status: pending
+status: confirmed
 ---
 
 We study adversarial robustness of message-passing networks under structural

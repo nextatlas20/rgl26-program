@@ -4,7 +4,7 @@ speaker: "Dr. Priya Raman"
 affiliation: "Indian Institute of Science"
 email: "priya.raman@iisc.ac.in"
 title: "Fairness in Graph Mining Pipelines"
-status: pending
+status: declined
 ---
 
 We trace how sampling, message passing and ranking each introduce group-level

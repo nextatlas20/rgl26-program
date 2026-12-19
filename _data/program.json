@@ -1,0 +1,12 @@
+{
+  "workshop": "RGL 2026",
+  "confirmed_count": 5,
+  "declined_count": 2,
+  "sessions": [
+    {"slot": "09:00", "speaker": "Prof. Hannah Lee", "title": "Opening Remarks and Workshop Overview", "materials": null},
+    {"slot": "09:30", "speaker": "Dr. Maya Chen", "title": "Graph Augmentation Beyond Homophily", "materials": "https://github.com/nextatlas20/rgl26-graph-augmentation-materials"},
+    {"slot": "10:15", "speaker": "Lin Wei", "title": "Scalable GNN Training for Billion-Node Graphs", "materials": "https://github.com/nextatlas20/rgl26-scalable-gnn-materials"},
+    {"slot": "14:15", "speaker": "Dr. Sofia Alvarez", "title": "Graph Foundation Models: From Pretraining to Deployment", "materials": null},
+    {"slot": "15:00", "speaker": "Dr. Jonas Berg", "title": "Robust GNN Defense", "materials": null}
+  ]
+}
